@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;     
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4;
+    color: #1a1a2e;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+}
+
+nav {
+    background-color: #192822;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    
+}   
+
+nav .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+    display: flex;        /* add this */
+    align-items: center;  /* add this */
+    line-height: 1;       /* add this */
+
+}   
+
+nav .logo img {
+    height: 55px;        /* controls the size */
+    width: auto;         /* keeps aspect ratio */
+    border-radius: 50%;  /* makes it a circle — looks nice for profile pics! */
+    display: block;  
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    
+    
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color:#49905b;
+}
+
+footer {
+    background-color: #192822;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #192822;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #49905b;
+}
+
+main {
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 60px auto;
+    flex: 1;
+    width: 100%;
+}
+
+main h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.hero {
+    
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 70vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.about {
+    padding: 40px 20px;
+    text-align: center;
+
+ }
+
+ .about p {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 30px;
+ }
+
+ .skills {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    justify-content: center;
+
+ }
+
+ .skills li {
+    background-color: #192822;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+        padding: 10px 15px;
+
+ }
+
+ .about .btn    {
+    margin-top: 30px;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+ }
+
+ .contact {
+    padding: 40px 20px;
+    text-align: center;
+ }
+    .contact h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+.contact-info {
+    list-style: none;
+
+}
+
+.contact-info li {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-info a {
+    color: #192822;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.contact-info a:hover {
+    color: #49905b;
+}
+
+.not-found {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.not-found i {
+    font-size: 5em;
+    color: #192822;
+    margin-bottom: 20px;
+}
+
+.not-found h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.not-found p {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 30px;
+}
